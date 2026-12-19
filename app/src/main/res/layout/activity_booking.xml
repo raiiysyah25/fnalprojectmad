@@ -16,94 +16,94 @@
             android:id="@+id/backButton"
             android:layout_width="wrap_content"
             android:layout_height="44dp"
+            android:clickable="true"
+            android:focusable="true"
             android:gravity="center_vertical"
+            android:paddingEnd="15dp"
             android:text="←  BACK TO ROOMS"
             android:textColor="#263A50"
-            android:textStyle="bold"
             android:textSize="12sp"
-            android:paddingEnd="15dp"
-            android:clickable="true"
-            android:focusable="true" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:letterSpacing="0.15"
             android:text="YOUR NEXT"
             android:textColor="#A18465"
             android:textSize="12sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.15"
-            android:layout_marginTop="25dp" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
             android:text="Study session."
             android:textColor="#263A50"
             android:textSize="32sp"
-            android:textStyle="bold"
-            android:layout_marginTop="5dp" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="4dp"
             android:text="Reserve your favourite space and make time for great ideas."
             android:textColor="#77736D"
-            android:textSize="14sp"
-            android:lineSpacingExtra="4dp"
-            android:layout_marginTop="8dp" />
+            android:textSize="14sp" />
 
         <!-- ROOM INFORMATION -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="20dp"
+            android:layout_marginTop="25dp"
             android:background="@drawable/bg_booking_card"
-            android:layout_marginTop="25dp">
+            android:orientation="vertical"
+            android:padding="20dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:letterSpacing="0.12"
                 android:text="YOUR SELECTED SPACE"
                 android:textColor="#A18465"
                 android:textSize="10sp"
-                android:textStyle="bold"
-                android:letterSpacing="0.12" />
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/roomTitle"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
                 android:text="Discussion Room A"
                 android:textColor="#263A50"
                 android:textSize="23sp"
-                android:textStyle="bold"
-                android:layout_marginTop="10dp" />
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/capacityText"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
                 android:text="Maximum capacity: 6 people"
                 android:textColor="#77736D"
-                android:textSize="13sp"
-                android:layout_marginTop="7dp" />
+                android:textSize="13sp" />
 
             <View
                 android:layout_width="match_parent"
                 android:layout_height="1dp"
-                android:background="#E8E1D5"
-                android:layout_marginTop="18dp" />
+                android:layout_marginTop="18dp"
+                android:background="#E8E1D5" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
                 android:text="✦  PRIVATE STUDY SPACE"
                 android:textColor="#48685B"
                 android:textSize="11sp"
-                android:textStyle="bold"
-                android:layout_marginTop="15dp" />
+                android:textStyle="bold" />
 
         </LinearLayout>
 
@@ -111,73 +111,73 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
             android:text="Booking Details"
             android:textColor="#263A50"
             android:textSize="21sp"
-            android:textStyle="bold"
-            android:layout_marginTop="30dp" />
+            android:textStyle="bold" />
 
         <!-- DATE -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
             android:text="SELECT DATE"
             android:textColor="#A18465"
             android:textSize="11sp"
-            android:textStyle="bold"
-            android:layout_marginTop="20dp" />
+            android:textStyle="bold" />
 
         <EditText
             android:id="@+id/dateInput"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="9dp"
+            android:background="@drawable/bg_booking_input"
+            android:clickable="true"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+            android:focusable="false"
+            android:hint="Choose your booking date"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
-            android:hint="Choose your booking date"
             android:textColor="#263A50"
             android:textColorHint="#99938A"
-            android:textSize="14sp"
-            android:focusable="false"
-            android:clickable="true"
-            android:background="@drawable/bg_booking_input"
-            android:drawableEnd="@android:drawable/ic_menu_my_calendar" />
+            android:textSize="14sp" />
 
-        <!-- TIME SLOTS -->
+        <!-- TIME SLOTS (SPINNER) -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
             android:text="CHOOSE YOUR SESSION"
             android:textColor="#A18465"
             android:textSize="11sp"
-            android:textStyle="bold"
-            android:layout_marginTop="24dp" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
             android:text="Each reservation is limited to 2 hours."
             android:textColor="#77736D"
-            android:textSize="12sp"
-            android:layout_marginTop="5dp" />
+            android:textSize="12sp" />
 
         <Spinner
             android:id="@+id/timeSpinner"
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="10dp"
+            android:background="@drawable/bg_booking_input"
             android:paddingStart="12dp"
-            android:paddingEnd="12dp"
-            android:background="@drawable/bg_booking_input" />
+            android:paddingEnd="12dp" />
 
         <!-- PARTICIPANTS -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="18dp"
+            android:layout_marginTop="25dp"
             android:background="@drawable/bg_booking_card"
-            android:layout_marginTop="25dp">
+            android:orientation="vertical"
+            android:padding="18dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -191,55 +191,66 @@
                 android:id="@+id/participantText"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
                 android:text="Number of participants: 1"
                 android:textColor="#263A50"
                 android:textSize="16sp"
-                android:textStyle="bold"
-                android:layout_marginTop="12dp" />
+                android:textStyle="bold" />
 
             <SeekBar
                 android:id="@+id/participantSeekBar"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
+                android:progressBackgroundTint="#D9D1C5"
                 android:progressTint="#263A50"
-                android:thumbTint="#263A50"
-                android:progressBackgroundTint="#D9D1C5" />
+                android:thumbTint="#263A50" />
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
                 android:text="Adjust the number of people joining your session."
                 android:textColor="#99938A"
-                android:textSize="11sp"
-                android:layout_marginTop="5dp" />
+                android:textSize="11sp" />
 
         </LinearLayout>
+
+        <!-- TERMS CHECKBOX -->
+        <CheckBox
+            android:id="@+id/termsCheckBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:buttonTint="#263A50"
+            android:text="I agree to the room rules and 2-hour session limit."
+            android:textColor="#263A50"
+            android:textSize="13sp" />
 
         <!-- CONFIRM BUTTON -->
         <Button
             android:id="@+id/confirmButton"
             android:layout_width="match_parent"
             android:layout_height="58dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_booking_button"
+            android:backgroundTint="@null"
+            android:letterSpacing="0.04"
             android:text="CONFIRM RESERVATION  →"
             android:textColor="#FFFFFF"
             android:textSize="13sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.04"
-            android:background="@drawable/bg_booking_button"
-            android:backgroundTint="@null"
-            android:layout_marginTop="28dp" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="LIBRARY CORNER  •  MAKE ROOM FOR IDEAS"
-            android:textColor="#A18465"
-            android:textSize="10sp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="20dp"
             android:gravity="center"
             android:letterSpacing="0.07"
-            android:layout_marginTop="24dp"
-            android:layout_marginBottom="20dp" />
+            android:text="LIBRARY CORNER  •  MAKE ROOM FOR IDEAS"
+            android:textColor="#A18465"
+            android:textSize="10sp" />
 
     </LinearLayout>
 
